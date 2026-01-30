@@ -1,0 +1,127 @@
+
+.admin-dashboard {
+  min-height: 100vh;
+  background: #f7fafc;
+}
+
+.admin-layout {
+  display: flex;
+  min-height: calc(100vh - 64px);
+}
+
+.admin-sidebar {
+  width: 260px;
+  background: white;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 64px;
+  height: calc(100vh - 64px);
+  overflow-y: auto;
+}
+
+.sidebar-nav {
+  padding: 20px 0;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  color: #4a5568;
+  text-decoration: none;
+  transition: all 0.2s;
+  font-weight: 500;
+  border-left: 3px solid transparent;
+}
+
+.sidebar-link:hover {
+  background: #f7fafc;
+  color: #667eea;
+}
+
+.sidebar-link.active {
+  background: linear-gradient(90deg, rgba(102, 126, 234, 0.1) 0%, transparent 100%);
+  color: #667eea;
+  border-left-color: #667eea;
+}
+
+.sidebar-link svg {
+  font-size: 20px;
+}
+
+.admin-main {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.admin-content {
+  max-width: 1200px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  color: #718096;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.overview-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border-top: 4px solid;
+}
+
+.overview-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.overview-card-purple { border-top-color: #667eea; }
+.overview-card-blue { border-top-color: #4299e1; }
+.overview-card-green { border-top-color: #48bb78; }
+.overview-card-orange { border-top-color: #ed8936; }
+.overview-card-teal { border-top-color: #38b2ac; }
+.overview-card-red { border-top-color: #f56565; }
+
+.overview-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.overview-card-purple .overview-icon { color: #667eea; }
+.overview-card-blue .overview-icon { color: #4299e1; }
+.overview-card-green .overview-icon { color: #48bb78; }
+.overview-card-orange .overview-icon { color: #ed8936; }
+.overview-card-teal .overview-icon { color: #38b2ac; }
+.overview-card-red .overview-icon { color: #f56565; }
+
+.overview-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.overview-card p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
